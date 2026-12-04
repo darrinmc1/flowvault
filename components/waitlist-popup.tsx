@@ -107,7 +107,7 @@ export function WaitlistPopup() {
               </h2>
 
               <p className="text-slate-400 text-sm leading-relaxed mb-6">
-                We'll email you when new templates and guides are published.
+                We&apos;ll email you when new templates and guides are published.
               </p>
 
               <form
@@ -158,7 +158,7 @@ export function WaitlistPopup() {
                 You&apos;re In!
               </h2>
               <p className="text-slate-400 text-sm leading-relaxed mb-6 max-w-[320px]">
-                Thanks, you're on the list.
+                Thanks, you&apos;re on the list.
               </p>
               <button
                 onClick={handleClose}
