@@ -51,7 +51,7 @@ export function WaitlistPopup() {
       const res = await fetch('/api/subscribe', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email, website: honeypot })
+        body: JSON.stringify({ email, source: 'popup', website: honeypot })
       })
       if (res.ok) setSubmitted(true)
     } catch (error) {
@@ -103,11 +103,11 @@ export function WaitlistPopup() {
               </div>
 
               <h2 className="text-2xl font-extrabold tracking-tight text-white mb-2 font-display">
-                Get <span className="gradient-text-cyan">Free Workflow Tips</span>
+                Let me know when new <span className="gradient-text-cyan">workflow templates</span> are published
               </h2>
 
               <p className="text-slate-400 text-sm leading-relaxed mb-6">
-                New n8n automation templates and tips every week. Early supporters will hear about launch pricing first.
+                We&apos;ll email you when new templates and guides are published.
               </p>
 
               <form
@@ -144,12 +144,9 @@ export function WaitlistPopup() {
                   type="submit"
                   className="w-full py-3.5 px-4 rounded-xl font-bold text-white bg-gradient-to-r from-orange-500 to-amber-600 hover:from-orange-400 hover:to-amber-500 shadow-lg shadow-orange-500/20 hover:shadow-orange-500/35 transition-all duration-300 hover:scale-[1.02] active:scale-[0.98] text-sm tracking-wide"
                 >
-                  Get Weekly Templates
+                  Keep me informed
                 </button>
 
-                <p className="text-slate-500 text-[11px] text-center mt-2 leading-relaxed">
-                  No spam. Unsubscribe with one click.
-                </p>
               </form>
             </>
           ) : (
@@ -161,7 +158,7 @@ export function WaitlistPopup() {
                 You&apos;re In!
               </h2>
               <p className="text-slate-400 text-sm leading-relaxed mb-6 max-w-[320px]">
-                Check your inbox for a welcome email. New workflows drop every week.
+                Thanks, you&apos;re on the list.
               </p>
               <button
                 onClick={handleClose}
